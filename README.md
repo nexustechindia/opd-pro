@@ -6,12 +6,12 @@ Clinic software for a doctor's OPD on a Windows PC: patient records, prescriptio
 
 ## Download
 
-**[Download OPD Pro](https://github.com/sachnex/opd-pro/releases/latest/download/OPDPro-Setup.zip)** (the newest version, about 17 MB)
+**[Download OPD Pro](https://nexustechnologiesindia.com/download/opdpro.zip)** (the newest version, about 27 MB)
 
 1. Right-click the downloaded zip, choose *Properties*, tick *Unblock* and press *OK*.
 2. Right-click it again and choose *Extract All*.
 3. In the extracted *OPDPro Setup* folder, double-click **Setup.bat**. It installs OPD Pro in `C:\OPDPro`, puts its icon on the desktop and starts it.
-4. Log in as `admin` with the password `admin`; OPD Pro then asks for a new password.
+4. For your first login, ask us on WhatsApp: the button is on the [OPD Pro page](https://nexustechnologiesindia.com/opdpro/#install), with the full installation guide.
 
 OPD Pro runs as a 30-day trial until the PC is registered (*Setup > Licence*). If Windows says *Windows protected your PC*, choose *More info*, then *Run anyway*.
 
