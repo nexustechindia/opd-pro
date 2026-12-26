@@ -1,0 +1,1 @@
+{"name": "OPD Pro", "short_name": "OPD Pro", "start_url": "./", "scope": "./", "id": "./", "display": "standalone", "background_color": "#f3f8f6", "theme_color": "#0d5c52", "icons": [{"src": "icon.png", "sizes": "256x256", "type": "image/png"}]}

@@ -1,0 +1,115 @@
+{
+ "product": "OPD Pro for iPhone",
+ "version": "3.0.0",
+ "size": 25105087,
+ "files": {
+  "bridge.js": {
+   "at": "v/3.0.0/bridge.js",
+   "size": 7794,
+   "sha256": "5271a0cdc78ba2b038c00f30da908658b650827f974a1de584370ca409f79e3b"
+  },
+  "config.json": {
+   "at": "v/3.0.0/config.json",
+   "size": 35,
+   "sha256": "6aa04a32790b209ae3635d85950468491cd567a98081ab67d035a6259724ea98"
+  },
+  "icon-192.png": {
+   "at": "v/3.0.0/icon-192.png",
+   "size": 17359,
+   "sha256": "1fadab122457d1533571f278f23f63a0e82f57e7d17dcd74eb41cdccc7b976cf"
+  },
+  "icon-512.png": {
+   "at": "v/3.0.0/icon-512.png",
+   "size": 46873,
+   "sha256": "ac81ad33ee69197821f574ae231b36b217e6adce489e71e7bb76e573c861cfc2"
+  },
+  "icon-maskable.png": {
+   "at": "v/3.0.0/icon-maskable.png",
+   "size": 42488,
+   "sha256": "0eea5cb2e9743e24eeecc0be4dddf5d59e220ac9b23d5726984cc5e7663fc4b1"
+  },
+  "icon.png": {
+   "at": "v/3.0.0/icon.png",
+   "size": 51850,
+   "sha256": "5b58664fcfe7bb2d24999525fb2baf0477ce08c578a2d865f7be1370a4bc341a"
+  },
+  "index.html": {
+   "at": "v/3.0.0/index.html",
+   "size": 9117,
+   "sha256": "a2b3b7145ca17e88fffb2c32d6a27c73cc3d9a8e8ff4bd598694fde9b4093aca"
+  },
+  "manifest.webmanifest": {
+   "at": "v/3.0.0/manifest.webmanifest",
+   "size": 471,
+   "sha256": "4953d845c1b3cec46d1a87dc0d64410dff066dde93efeadda2a510181de902bb"
+  },
+  "medicines.zip": {
+   "at": "v/3.0.0/medicines.zip",
+   "size": 8616143,
+   "sha256": "10e684ada88aaf7386439d3bcfa9899ada5091d61ddf49ca5f917f3f0e6e8a78"
+  },
+  "paper.js": {
+   "at": "v/3.0.0/paper.js",
+   "size": 17278,
+   "sha256": "c8b759da79c73874691a6498e89690b3cafc9c32923666c4f3f91390e1049872"
+  },
+  "place.js": {
+   "at": "v/3.0.0/place.js",
+   "size": 5466,
+   "sha256": "89f0be9504fe0ce1733fa959ba47e4745aa76bc1f83486b565623c8ca2a42279"
+  },
+  "program.zip": {
+   "at": "v/3.0.0/program.zip",
+   "size": 2681225,
+   "sha256": "708c94bb2f422866552d73426c3eae91f121002f5dc56af9ba1b9917f51df7cd"
+  },
+  "shell.css": {
+   "at": "v/3.0.0/shell.css",
+   "size": 5467,
+   "sha256": "fee520fe5b9ccf98403552d788ad865c7d7b0cca7b28df9e4e7aabb0e8a65d81"
+  },
+  "shell.js": {
+   "at": "v/3.0.0/shell.js",
+   "size": 46419,
+   "sha256": "16590c29975bf4a9a0e78c3c8863dc48a66e20b1637df0f2f0caf81782b11726"
+  },
+  "store.js": {
+   "at": "v/3.0.0/store.js",
+   "size": 14404,
+   "sha256": "6fe4728d10c8a6d377c4638c34c094a516f7cb7703cb31bf55c23401c837b5b4"
+  },
+  "worker.js": {
+   "at": "v/3.0.0/worker.js",
+   "size": 12162,
+   "sha256": "52be69eae939a7135946f13b11416a4de32d2f247f270c489284761a79f63aea"
+  },
+  "py/pyodide.mjs": {
+   "at": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.mjs",
+   "size": 17758,
+   "sha256": "1bb8cc14f9405aaa7cd4e00c12edd0a8539de9cc026618d6ee5a9663f367dc70"
+  },
+  "py/pyodide.asm.mjs": {
+   "at": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.asm.mjs",
+   "size": 1250259,
+   "sha256": "22514b8be6980e28a02c8b1d6387ce8dfe666fc4edf8d547cff5dce29ff4d972"
+  },
+  "py/pyodide.asm.wasm": {
+   "at": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide.asm.wasm",
+   "size": 9597892,
+   "sha256": "e14d49ceca9b4a0e274ea918f3a898de2d3880b6e5573a6cfe1a2267ecc70329"
+  },
+  "py/python_stdlib.zip": {
+   "at": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/python_stdlib.zip",
+   "size": 2545550,
+   "sha256": "2bd3394a145bfbbe5bbc9d9d6ab9136abbb986c6fef6c142b3a2962227aa5c28"
+  },
+  "py/pyodide-lock.json": {
+   "at": "https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyodide-lock.json",
+   "size": 119077,
+   "sha256": "5dc2fc119108bc148c7457dc86e7675b5c87e1cafd420b9c34c1eaef7b36c010"
+  }
+ },
+ "notes": "OPD Pro is now OPDNova, by Nexus. It is the same app with a new name: your patients, settings and licence stay as they are. The name under the icon on your Home Screen stays OPD Pro, because the iPhone or iPad keeps it. Please do not remove that icon: your records are in it. New: add all the medicines first, one after another, and change a dose afterwards. A clearer Analysis page. A dark screen, if you like one: tap the moon on the main screen. And after saving, the app says which medicines were given by the clinic and are not on the printed prescription. Swiping back works on every screen now.",
+ "date": "2026-12-26",
+ "signature": "6c9a2b278f85049dd5162c6a1d2990659acedb78769ae6e1daf578c6ecb641d9cd826c6bd529c4a9374c1c8d09dc3bd05efb7295617dc50fa45791a9b33a8809"
+}

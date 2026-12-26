@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="OPD Pro">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="OPD Pro for iPhone and iPad, for a doctor's clinic.">
+<title>OPD Pro</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="shell.css">
+<style id="page-size"></style>
+</head>
+<body>
+<iframe id="app" title="OPD Pro"></iframe>
+
+<section class="card-up" id="copy" hidden>
+  <div><b>Back up today's work</b><p>If this device is lost or the app is removed, only a backup brings your records back. Choose Save to Files, then iCloud Drive. <span id="copy-last"></span></p></div>
+  <div class="row"><button type="button" id="copy-go">Back up now</button><button type="button" class="plain" id="copy-later">Later</button></div>
+</section>
+
+<section class="veil" id="wa" hidden><div class="sheet" role="dialog" aria-label="Send on WhatsApp">
+  <h2>WhatsApp to <span id="wa-to"></span></h2>
+  <button type="button" id="wa-picture">Picture, in the patient's own chat</button>
+  <div id="wa-steps" hidden><p>The picture is copied. In the chat: hold your finger on the message box, tap <b>Paste</b>, then send.</p><button type="button" id="wa-chat">Open the patient's chat</button></div>
+  <button type="button" class="plain" id="wa-pdf">PDF: choose the patient in WhatsApp</button>
+  <p id="wa-hint" role="status"></p>
+  <button type="button" class="bare" id="wa-shut">Cancel</button>
+</div></section>
+
+<section class="photo" id="photo" hidden><img id="photo-picture" alt="Report"><button type="button" id="photo-shut">Close</button></section>
+
+<section class="cover" id="install" hidden>
+  <img src="icon.png" alt="">
+  <h1>OPD Pro for iPhone and iPad</h1>
+  <p id="install-text">Put OPD Pro on the Home Screen. It then works like any other app, also without the internet.</p>
+  <ol id="install-steps">
+    <li>Open this page in <b>Safari</b>.</li>
+    <li>Tap <b>Share</b> <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 11H5v10h14V11h-2"/></svg>, the square with an arrow.</li>
+    <li>Scroll down, tap <b>Add to Home Screen</b>, then <b>Add</b>.</li>
+    <li>Open <b>OPD Pro</b> from the Home Screen. The first time it downloads about 25 MB.</li>
+  </ol>
+  <ol id="install-mac" hidden><li>Open this page in <b>Safari</b>.</li><li>In the menu, choose <b>File</b>, then <b>Add to Dock</b>.</li><li>Open <b>OPD Pro</b> from the Dock.</li></ol>
+  <p id="install-other" hidden><a href="https://nexustechnologiesindia.com/opdpro/">nexustechnologiesindia.com/opdpro</a></p>
+</section>
+
+<section class="cover" id="starting" hidden>
+  <img src="icon.png" alt="">
+  <h1>OPD Pro</h1>
+  <p id="start-text" role="status">Starting…</p>
+  <div class="meter" id="start-meter" hidden><i></i></div>
+  <div class="row"><button type="button" id="start-again" hidden>Try again</button><button type="button" class="plain" id="start-send" hidden>Send the details</button></div>
+</section>
+
+<div class="card-up" id="ready" hidden><span id="ready-text"></span><div class="row"><button type="button" id="ready-go">Go on</button><button type="button" class="plain" id="ready-shut">Cancel</button></div></div>
+<input type="file" id="backup-box" hidden>
+<div id="print-area"></div>
+<script src="paper.js"></script>
+<script src="shell.js"></script>
+</body>
+</html>
